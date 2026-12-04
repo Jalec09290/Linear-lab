@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear Lab</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eee6ff, #d8c4f2, #e7dcfa);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(120deg, #8f65b7, #a982cf);
+            color: white;
+            padding: 30px 15px;
+            border-bottom: 3px solid #b58ad8;
+        }
+
+        header h1 {
+            color: #f7efff;
+            font-size: 38px;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        nav {
+            background: #c8afe8;
+            padding: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #f7efff;
+            text-decoration: none;
+            border: 2px solid #b58ad8;
+            border-radius: 25px;
+            padding: 10px 22px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background: #b58ad8;
+            color: #4d3268;
+        }
+
+        .background {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            color: #9b72c7;
+            opacity: 0.12;
+            font-size: 28px;
+            line-height: 100px;
+            word-spacing: 40px;
+            pointer-events: none;
+        }
+
+        .content {
+            background: linear-gradient(135deg, #d6c0ee, #c7ace4);
+            border: 2px solid #b58ad8;
+            border-radius: 18px;
+            margin: 25px auto;
+            padding: 25px;
+            width: 90%;
+            max-width: 1100px;
+            box-shadow: 0 8px 20px #0005;
+            color: white;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #f7efff;
+        }
+
+        .equation-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .equation-card {
+            background: linear-gradient(145deg, #cbb1e8, #b99bdc);
+            border: 2px solid #b58ad8;
+            border-radius: 14px;
+            padding: 10px;
+            min-width: 0;
+            box-shadow: 0 6px 15px #0004;
+        }
+
+        .equation-card h3 {
+            color: #f7efff;
+            font-size: 15px;
+            margin: 5px 0;
+        }
+
+        .equation {
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .equation-card table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 6px;
+        }
+
+        .equation-card th,
+        .equation-card td {
+            border: 1px solid #8c6bad;
+            padding: 5px;
+            font-size: 14px;
+            text-align: center;
+            color: white;
+        }
+
+        .equation-card th {
+            background: #b58ad8;
+            color: #4b3262;
+        }
+
+        .equation-card td {
+            background: #ffffff80;
+        }
+
+        #equationGraph {
+            display: block;
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 15px auto;
+            background: #f8f2ff;
+            border: 2px solid #b79ad4;
+            border-radius: 12px;
+        }
+
+        iframe {
+            margin: 10px;
+            max-width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            .equation-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 500px) {
+            .equation-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background">
+        ∑ &nbsp; π &nbsp; x² + y² = r² &nbsp; √144 = 12
+        <br>
+        y = mx + b &nbsp; ∞ &nbsp; a² + b² = c²
+        <br>
+        ∫ x dx &nbsp; 2x + 5 = 15 &nbsp; sin²x + cos²x = 1
+        <br>
+        Δ &nbsp; f(x) &nbsp; πr² &nbsp; x² - 4 = 0
+        <br>
+        √x &nbsp; ∑n &nbsp; y = 2x - 7 &nbsp; θ
+    </div>
+
+    <header>
+        <h1>Linear Lab</h1>
+        <p>Learning Mathematics Made Simple</p>
+    </header>
+
+    <nav>
+        <a href="T2 ICT, MATH, TLE PT.html">Home</a>
+        <a href="Draft.html">Stained-Glass Design</a>
+    </nav>
+
+    <div class="content">
+        <h2>Introduction</h2>
+
+        <p>
+            Mathematics is the study of numbers, patterns, and equations.
+            It helps us solve problems in our everyday lives.
+        </p>
+
+        <p>
+            Linear Lab is an educational website that focuses on
+            solving linear equations and understanding mathematical concepts.
+        </p>
+
+        <p>
+            Linear equations are used in everyday situations such as
+            calculating expenses, distances, and measurements.
+        </p>
+    </div>
+
+    <div class="content">
+        <h2>How to Solve Linear Equations</h2>
+
+        <p>
+            Watch these videos to learn how to solve linear equations.
+        </p>
+
+        <iframe width="300" height="200"
+            src="https://www.youtube.com/embed/VIDEO_ID_1"
+            title="Linear Equations Video 1">
+        </iframe>
+
+        <iframe width="300" height="200"
+            src="https://www.youtube.com/embed/VIDEO_ID_2"
+            title="Linear Equations Video 2">
+        </iframe>
+    </div>
+
+    <div class="content">
+        <h2>Equations and Table of Values</h2>
+
+        <p>
+            The following equations and values are taken
+            from our completed Math worksheet.
+        </p>
+
+        <div class="equation-grid">
+
+            <div class="equation-card">
+                <h3>Linear Equation 1</h3>
+                <div class="equation">x - 2 = 5</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>7</td><td>1</td></tr>
+                    <tr><td>7</td><td>0</td></tr>
+                    <tr><td>7</td><td>-1</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 4</h3>
+                <div class="equation">y + 8 = 6</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>-2</td></tr>
+                    <tr><td>0</td><td>-2</td></tr>
+                    <tr><td>-1</td><td>-2</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 7</h3>
+                <div class="equation">y = ½x - 3</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>-2.5</td></tr>
+                    <tr><td>0</td><td>-3</td></tr>
+                    <tr><td>-1</td><td>-3.5</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 10</h3>
+                <div class="equation">y = -2x + 8</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>6</td></tr>
+                    <tr><td>0</td><td>8</td></tr>
+                    <tr><td>-1</td><td>10</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 2</h3>
+                <div class="equation">x - 4 = -2</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>2</td><td>1</td></tr>
+                    <tr><td>2</td><td>0</td></tr>
+                    <tr><td>2</td><td>-1</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 5</h3>
+                <div class="equation">y - 5 = -4</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>1</td></tr>
+                    <tr><td>0</td><td>1</td></tr>
+                    <tr><td>-1</td><td>1</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 8</h3>
+                <div class="equation">y = x + 5</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>6</td></tr>
+                    <tr><td>0</td><td>5</td></tr>
+                    <tr><td>-1</td><td>4</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 11</h3>
+                <div class="equation">y = x - 9</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>-8</td></tr>
+                    <tr><td>0</td><td>-9</td></tr>
+                    <tr><td>-1</td><td>-10</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 3</h3>
+                <div class="equation">x + 10 = 5</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>-5</td><td>1</td></tr>
+                    <tr><td>-5</td><td>0</td></tr>
+                    <tr><td>-5</td><td>-1</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 6</h3>
+                <div class="equation">y - 10 = -4</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>6</td></tr>
+                    <tr><td>0</td><td>6</td></tr>
+                    <tr><td>-1</td><td>6</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 9</h3>
+                <div class="equation">y = 2x - 7</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>-5</td></tr>
+                    <tr><td>0</td><td>-7</td></tr>
+                    <tr><td>-1</td><td>-9</td></tr>
+                </table>
+            </div>
+
+            <div class="equation-card">
+                <h3>Linear Equation 12</h3>
+                <div class="equation">y = -¼x + 5</div>
+                <table>
+                    <tr><th>x</th><th>y</th></tr>
+                    <tr><td>1</td><td>4.75</td></tr>
+                    <tr><td>0</td><td>5</td></tr>
+                    <tr><td>-1</td><td>5.25</td></tr>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>Graph of the 12 Linear Equations</h2>
+        <p>
+            The graph shows all twelve equations. Each quadrant extends
+            10 units from the origin.
+        </p>
+
+        <canvas id="equationGraph" width="700" height="700"
+                aria-label="Graph of all twelve linear equations"></canvas>
+    </div>
+
+    <script>
+        const canvas = document.getElementById("equationGraph");
+        const ctx = canvas.getContext("2d");
+
+        const width = canvas.width;
+        const height = canvas.height;
+        const scale = 30;
+        const originX = width / 2;
+        const originY = height / 2;
+
+        function toCanvasX(x) {
+            return originX + x * scale;
+        }
+
+        function toCanvasY(y) {
+            return originY - y * scale;
+        }
+
+        // Graph background
+        ctx.fillStyle = "#f8f2ff";
+        ctx.fillRect(0, 0, width, height);
+
+        // Grid lines from -10 to 10
+        ctx.strokeStyle = "#dfcef3";
+        ctx.lineWidth = 1;
+
+        for (let i = -10; i <= 10; i++) {
+            ctx.beginPath();
+            ctx.moveTo(toCanvasX(i), 0);
+            ctx.lineTo(toCanvasX(i), height);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.moveTo(0, toCanvasY(i));
+            ctx.lineTo(width, toCanvasY(i));
+            ctx.stroke();
+        }
+
+        // Coordinate axes
+        ctx.strokeStyle = "#68458a";
+        ctx.lineWidth = 2;
+
+        ctx.beginPath();
+        ctx.moveTo(0, originY);
+        ctx.lineTo(width, originY);
+        ctx.moveTo(originX, 0);
+        ctx.lineTo(originX, height);
+        ctx.stroke();
+
+        // Axis labels and numbers
+        ctx.fillStyle = "#4d3268";
+        ctx.font = "13px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+
+        for (let i = -10; i <= 10; i++) {
+            if (i !== 0) {
+                ctx.fillText(i, toCanvasX(i), originY + 5);
+            }
+        }
+
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+
+        for (let i = -10; i <= 10; i++) {
+            if (i !== 0) {
+                ctx.fillText(i, originX + 5, toCanvasY(i));
+            }
+        }
+
+        ctx.fillText("x", width - 18, originY - 12);
+        ctx.fillText("y", originX + 10, 15);
+
+        // Non-vertical equations
+        const lines = [
+            { m: 0, b: -2, color: "#9966cc" },
+            { m: 0.5, b: -3, color: "#b07cc6" },
+            { m: -2, b: 8, color: "#70469b" },
+            { m: 0, b: 1, color: "#c5a8df" },
+            { m: 1, b: 5, color: "#8a5bb5" },
+            { m: 1, b: -9, color: "#a875ff" },
+            { m: 0, b: 6, color: "#b79ad4" },
+            { m: 2, b: -7, color: "#68458a" },
+            { m: -0.25, b: 5, color: "#9966cc" }
+        ];
+
+        lines.forEach(line => {
+            ctx.strokeStyle = line.color;
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+
+            for (let x = -10; x <= 10; x += 0.1) {
+                const y = line.m * x + line.b;
+
+                if (x === -10) {
+                    ctx.moveTo(toCanvasX(x), toCanvasY(y));
+                } else {
+                    ctx.lineTo(toCanvasX(x), toCanvasY(y));
+                }
+            }
+
+            ctx.stroke();
+        });
+
+        // Vertical equations
+        const verticalLines = [
+            { x: 7, color: "#70469b" },
+            { x: 2, color: "#8a5bb5" },
+            { x: -5, color: "#a875ff" }
+        ];
+
+        verticalLines.forEach(line => {
+            ctx.strokeStyle = line.color;
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            ctx.moveTo(toCanvasX(line.x), toCanvasY(-10));
+            ctx.lineTo(toCanvasX(line.x), toCanvasY(10));
+            ctx.stroke();
+        });
+    </script>
+
+</body>
+</html>

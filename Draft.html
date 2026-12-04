@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stained-Glass Design</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #f8f3ff;
+            background: #241338;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: #392052;
+            border-bottom: 4px solid #b99add;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #eadcff;
+            font-size: 2.4rem;
+        }
+
+        header p {
+            color: #d8c4ef;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .content {
+            margin-bottom: 25px;
+            padding: 25px;
+            background: #3b2752;
+            border: 2px solid #a98acb;
+            border-radius: 15px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #e6d3ff;
+        }
+
+        .glass-design {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            max-width: 600px;
+            margin: 25px auto;
+            padding: 10px;
+            background: #171020;
+            border: 5px solid #b99add;
+            border-radius: 10px;
+        }
+
+        .glass {
+            min-height: 100px;
+            border: 3px solid #241338;
+            background: #a98acb;
+        }
+
+        .glass:nth-child(4n + 1) {
+            background: #d8c4ef;
+        }
+
+        .glass:nth-child(4n + 2) {
+            background: #8d70b5;
+        }
+
+        .glass:nth-child(4n + 3) {
+            background: #c3a6e8;
+        }
+
+        .glass:nth-child(4n) {
+            background: #6e528f;
+        }
+
+        .glass:nth-child(1),
+        .glass:nth-child(6),
+        .glass:nth-child(11),
+        .glass:nth-child(16) {
+            border-radius: 50% 10% 50% 10%;
+        }
+
+        .glass:nth-child(2),
+        .glass:nth-child(5),
+        .glass:nth-child(10),
+        .glass:nth-child(15) {
+            border-radius: 10% 50% 10% 50%;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 10px 18px;
+            color: #241338;
+            background: #d8c4ef;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            background: #f0e5ff;
+        }
+
+        ol {
+            line-height: 1.8;
+            padding-left: 25px;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: #d8c4ef;
+            background: #171020;
+            border-top: 2px solid #8d70b5;
+        }
+
+        @media (max-width: 600px) {
+            .glass-design {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .glass {
+                min-height: 65px;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Linear lab</h1>
+        <p>In this page we are showing our stained-glass design</p>
+    </header>
+
+    <main>
+  <center>  
+    <h2>STAINED-GLASS DESIGN</h2>
+    <p>A geometric design inspired by mathematics</p>
+  </center>
+	  <section class="content">
+	  
+			<h2>Our Design</h2>
+            <p>
+                This stained-glass design uses geometric shapes and a purple
+                color scheme. The arrangement of the shapes creates a pattern
+                inspired by mathematical designs.
+            </p>
+            <img src="" alt="Stained-glass design" width="600"> 
+			
+			<div class="description-box">
+    <h3>About the Design</h3>
+    <p>
+        This stained-glass design uses geometric shapes and patterns inspired
+        by mathematics, showing how art and math can work together.
+    </p>
+</div> 
+
+            <a class="back-link" href="T2 ICT, MATH, TLE PT.html">Back to Home</a>
+        </section>
+
+        <section class="content">
+            <h2>Group Members and Contributions</h2>
+            <ol>
+                <li>Juwan Alec A. Alpas - 5 - Code, Graph, Solving</li>
+                <li>Kate Johriel Duro - 5 - Adding the fabric</li>
+                <li>Zimaru Lee Davila - 5 - Graph, Solving</li>
+                <li>Aaliyah Gonzales - 4 - Bring Materials</li>
+                <li>Zyz Khim Mantile - 4 - Bring Materials</li>
+                <li>Thomas Inigo Gabriel L. Vallejo - 5 - Bring Materials, Graph, Solving</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Linear Lab | Mathematics Project</p>
+    </footer>
+
+</body>
+</html>
